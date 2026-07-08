@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "delta-sweets-kandi"
+  },
+  "targets": {
+    "delta-sweets-kandi": {
+      "hosting": {
+        "main": [
+          "delta-sweets-kandi"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
